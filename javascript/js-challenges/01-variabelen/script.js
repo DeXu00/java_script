@@ -19,7 +19,7 @@ let xp = 0;
 let xpTekst = 250;
 
 console.log("Zonder Number(): " + (xp + xpTekst));
-
+console.log(Number(xp + xpTekst));
 
 
 // 🥇 Goud
