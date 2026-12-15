@@ -25,4 +25,5 @@ console.log("XP:" + Number(xp + xpTekst));
 // 🥇 Goud
 
 
+
 // 🖥️ Op de pagina (goud): document.querySelector("#uitvoer").textContent = ...
