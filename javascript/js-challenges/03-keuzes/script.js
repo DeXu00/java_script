@@ -2,6 +2,14 @@
 let leeftijd = 16;
 
 // 🥉 Brons
+if(leeftijd >= 18) {
+    console.log("Welkom! Je mag ook naar de afterparty.");
+}
+    else if(leeftijd < 18 && leeftijd >= 16){
+        console.log("Welkom op het festival!");
+    } else { 
+        console.log("Sorry, alleen met een volwassene");
+    }
 
 
 // 🥈 Zilver (zet de nieuwe variabelen hier, bij leeftijd mag ook)
