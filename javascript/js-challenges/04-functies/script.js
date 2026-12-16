@@ -4,10 +4,14 @@
 // 🥉 Brons
 function begroet(naam) {
   // jouw code
+  return "Hoi" + " " + naam +  "!";
+  
 }
 
 function prijsMetKorting(prijs, kortingProcent) {
   // jouw code
+  return prijs - (prijs * kortingProcent / 100);
+ 
 }
 
 // 🥈 Zilver
